@@ -14,9 +14,6 @@ A deterministic firewall for non-deterministic agents. I'm currently building th
 - **Ecosystem**: Solana (RPC, Anchor, SVM)
 - **Tools**: Codex CLI (my right hand), Git/SSH, Axum
 
-### 📈 Current Mission
-Mastering Rust Infra & DeFi in 40 days while building the foundational security layer for the Agent Economy.
-
 ---
 
 *"Trust your Agent, but Verify the Transaction."*
